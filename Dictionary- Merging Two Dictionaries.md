@@ -11,8 +11,27 @@ To write a Python program that merges **two dictionaries** and combines their ke
 
 ## 🧾 Program
 
-Add code here
+import math
+
+
+class cse:
+    def mech(self, r):
+    
+        area = math.pi * (r ** 2)
+        
+        return area
+
+
+radius = float(input("Enter the radius of the circle: "))
+
+obj = cse()
+
+result = obj.mech(radius)
+
+print("Area of the circle:", result)
 
 ## Output
+<img width="380" height="63" alt="image" src="https://github.com/user-attachments/assets/304d4c91-cf35-4362-9ead-f5251922801c" />
 
 ## Result
+program has been executed successfully
